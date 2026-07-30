@@ -1,0 +1,128 @@
+{"kind":"deck","id":"pr/8shwpd","name":"Deck"}
+{"kind":"layout","layoutId":"30a87b1a-1673-4939-9ad4-5847543391a8","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"d05f64cc-e577-4c2d-9395-fa885d99494e","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/9rvli4","slide":1,"title":"20 分钟内部训练 · 教学合成","textShapes":5}
+{"kind":"textbox","id":"sh/6xobap87","slide":1,"name":"cover-eyebrow","text":"20 分钟内部训练 · 教学合成","textPreview":"20 分钟内部训练 · 教学合成","textChars":16,"textLines":1,"bbox":[42,42,430,32]}
+{"kind":"textbox","id":"sh/t0zu54ri","slide":1,"name":"cover-title","text":"把 AI 办公产物\n交给下一位审阅者","textPreview":"把 AI 办公产物 | 交给下一位审阅者","textChars":18,"textLines":2,"bbox":[42,166,940,210]}
+{"kind":"shape","id":"sh/8z6tczqx","slide":1,"name":"cover-accent-rule","bbox":[42,438,600,0]}
+{"kind":"textbox","id":"sh/juxczu9g","slide":1,"name":"cover-subtitle","text":"内容先行 · 版式聚焦 · 视觉复核","textPreview":"内容先行 · 版式聚焦 · 视觉复核","textChars":18,"textLines":1,"bbox":[42,472,760,58]}
+{"kind":"textbox","id":"sh/ytob6psv","slide":1,"name":"footer-label-1","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/lwfu14rm","slide":1,"name":"footer-number-1","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"notes","id":"nt/9rvli4","slide":1,"text":"开场提问：你收到过“文件已经生成，但不知道能不能用”的材料吗？\n今天不教动画和装饰，先解决交付可信度。\n\n[Sources]\n- input/01-task-brief.md\n- input/03-course-outline.md"}
+{"kind":"slide","id":"sl/iuov4k","slide":2,"title":"问题","textShapes":14}
+{"kind":"textbox","id":"sh/czeh4jax","slide":2,"name":"eyebrow-2","text":"问题","textPreview":"问题","textChars":2,"textLines":1,"bbox":[42,36,300,26]}
+{"kind":"textbox","id":"sh/rylgbetc","slide":2,"name":"slide-title-2","text":"漂亮文件仍可能无法交付","textPreview":"漂亮文件仍可能无法交付","textChars":11,"textLines":1,"bbox":[42,72,1196,66]}
+{"kind":"shape","id":"sh/qxcf2tsr","slide":2,"name":"appearance-panel","bbox":[42,174,560,410]}
+{"kind":"shape","id":"sh/pw3y9ob6","slide":2,"name":"handoff-panel","bbox":[638,174,600,410]}
+{"kind":"textbox","id":"sh/4vux0jal","slide":2,"name":"appearance-title","text":"看起来完成","textPreview":"看起来完成","textChars":5,"textLines":1,"bbox":[76,208,470,44]}
+{"kind":"shape","id":"sh/3ulg7et0","slide":2,"name":"appearance-list-dot-1","bbox":[78,286,10,10]}
+{"kind":"textbox","id":"sh/29cfy9sv","slide":2,"name":"appearance-list-item-1","text":"页面齐全","textPreview":"页面齐全","textChars":4,"textLines":1,"bbox":[102,276,446,56]}
+{"kind":"shape","id":"sh/h83y54ba","slide":2,"name":"appearance-list-dot-2","bbox":[78,348,10,10]}
+{"kind":"textbox","id":"sh/g7axwzap","slide":2,"name":"appearance-list-item-2","text":"颜色统一","textPreview":"颜色统一","textChars":4,"textLines":1,"bbox":[102,338,446,56]}
+{"kind":"shape","id":"sh/q10ze5oj","slide":2,"name":"appearance-list-dot-3","bbox":[78,410,10,10]}
+{"kind":"textbox","id":"sh/r29g7ap4","slide":2,"name":"appearance-list-item-3","text":"数字很多","textPreview":"数字很多","textChars":4,"textLines":1,"bbox":[102,400,446,56]}
+{"kind":"shape","id":"sh/s3ihgf6p","slide":2,"name":"appearance-list-dot-4","bbox":[78,472,10,10]}
+{"kind":"textbox","id":"sh/d4by9k7a","slide":2,"name":"appearance-list-item-4","text":"文件能打开","textPreview":"文件能打开","textChars":5,"textLines":1,"bbox":[102,462,446,56]}
+{"kind":"textbox","id":"sh/ix0zal8n","slide":2,"name":"handoff-title","text":"可以交付","textPreview":"可以交付","textChars":4,"textLines":1,"bbox":[674,208,500,44]}
+{"kind":"shape","id":"sh/3y9g3qp8","slide":2,"name":"handoff-list-dot-1","bbox":[676,286,10,10]}
+{"kind":"textbox","id":"sh/4zihcvqt","slide":2,"name":"handoff-list-item-1","text":"关键事实有来源","textPreview":"关键事实有来源","textChars":7,"textLines":1,"bbox":[700,276,476,56]}
+{"kind":"shape","id":"sh/50ry507y","slide":2,"name":"handoff-list-dot-2","bbox":[676,348,10,10]}
+{"kind":"textbox","id":"sh/u9gz6l8b","slide":2,"name":"handoff-list-item-2","text":"待确认项没有补猜","textPreview":"待确认项没有补猜","textChars":8,"textLines":1,"bbox":[700,338,476,56]}
+{"kind":"shape","id":"sh/vapgzqpw","slide":2,"name":"handoff-list-dot-3","bbox":[676,410,10,10]}
+{"kind":"textbox","id":"sh/ze5w7m5o","slide":2,"name":"handoff-list-item-3","text":"结构与视觉可复核","textPreview":"结构与视觉可复核","textChars":8,"textLines":1,"bbox":[700,400,476,56]}
+{"kind":"shape","id":"sh/ydcveho3","slide":2,"name":"handoff-list-dot-4","bbox":[676,472,10,10]}
+{"kind":"textbox","id":"sh/lgne9wnu","slide":2,"name":"handoff-list-item-4","text":"下一位知道谁来决定","textPreview":"下一位知道谁来决定","textChars":9,"textLines":1,"bbox":[700,462,476,56]}
+{"kind":"textbox","id":"sh/kfedgr69","slide":2,"name":"footer-label-2","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/725wbm50","slide":2,"name":"footer-number-2","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"notes","id":"nt/iuov4k","slide":2,"text":"让学员先只看左列，再揭示右列。\n强调：外观是交付的一部分，不是全部。\n\n[Sources]\n- input/02-source-article.md"}
+{"kind":"slide","id":"sl/0w6n9s","slide":3,"title":"方法","textShapes":13}
+{"kind":"textbox","id":"sh/d87alkne","slide":3,"name":"eyebrow-3","text":"方法","textPreview":"方法","textChars":2,"textLines":1,"bbox":[42,36,300,26]}
+{"kind":"textbox","id":"sh/qlgbqpon","slide":3,"name":"slide-title-3","text":"三轮工作，把不同问题分开解决","textPreview":"三轮工作，把不同问题分开解决","textChars":14,"textLines":1,"bbox":[42,72,1196,66]}
+{"kind":"shape","id":"sh/bmpsju58","slide":3,"name":"three-pass-line","bbox":[143,342,991,0]}
+{"kind":"shape","id":"sh/0bitwz6p","slide":3,"name":"stage-node-1","bbox":[126,325,34,34]}
+{"kind":"textbox","id":"sh/lcrap4na","slide":3,"name":"stage-label-1","text":"第一轮","textPreview":"第一轮","textChars":3,"textLines":1,"bbox":[124,270,180,32]}
+{"kind":"textbox","id":"sh/y9gbupoz","slide":3,"name":"stage-title-1","text":"内容","textPreview":"内容","textChars":2,"textLines":1,"bbox":[124,392,250,54]}
+{"kind":"textbox","id":"sh/zapsnu54","slide":3,"name":"stage-body-1","text":"受众、问题、结论、来源、边界","textPreview":"受众、问题、结论、来源、边界","textChars":14,"textLines":1,"bbox":[124,458,286,90]}
+{"kind":"shape","id":"sh/gfetkf6l","slide":3,"name":"stage-node-2","bbox":[484,325,34,34]}
+{"kind":"textbox","id":"sh/1gnad0n6","slide":3,"name":"stage-label-2","text":"第二轮","textPreview":"第二轮","textChars":3,"textLines":1,"bbox":[482,270,180,32]}
+{"kind":"textbox","id":"sh/lwzydg36","slide":3,"name":"stage-title-2","text":"版式","textPreview":"版式","textChars":2,"textLines":1,"bbox":[482,392,250,54]}
+{"kind":"textbox","id":"sh/0bqh4vm1","slide":3,"name":"stage-body-2","text":"一页一件事、层级、对齐、留白","textPreview":"一页一件事、层级、对齐、留白","textChars":14,"textLines":1,"bbox":[482,458,286,90]}
+{"kind":"shape","id":"sh/zahgbqlg","slide":3,"name":"stage-node-3","bbox":[842,325,34,34]}
+{"kind":"textbox","id":"sh/y98z2l4v","slide":3,"name":"stage-label-3","text":"第三轮","textPreview":"第三轮","textChars":3,"textLines":1,"bbox":[840,270,180,32]}
+{"kind":"textbox","id":"sh/90zyh03i","slide":3,"name":"stage-title-3","text":"视觉","textPreview":"视觉","textChars":2,"textLines":1,"bbox":[840,392,250,54]}
+{"kind":"textbox","id":"sh/8zqh8vmx","slide":3,"name":"stage-body-3","text":"数据、裁切、重叠、颜色、投影","textPreview":"数据、裁切、重叠、颜色、投影","textChars":14,"textLines":1,"bbox":[840,458,286,90]}
+{"kind":"textbox","id":"sh/nyhgfqlc","slide":3,"name":"footer-label-3","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/mx8z6l4r","slide":3,"name":"footer-number-3","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"notes","id":"nt/0w6n9s","slide":3,"text":"解释顺序：内容没定时不要先挑配图；版式没稳时不要先做动画。\n三轮可以循环，但每次只解决一类问题。\n\n[Sources]\n- input/02-source-article.md\n- input/03-course-outline.md"}
+{"kind":"slide","id":"sl/uz1ouv","slide":4,"title":"第一轮","textShapes":11}
+{"kind":"textbox","id":"sh/qd43y1kv","slide":4,"name":"eyebrow-4","text":"第一轮","textPreview":"第一轮","textChars":3,"textLines":1,"bbox":[42,36,300,26]}
+{"kind":"textbox","id":"sh/dgvm9gjm","slide":4,"name":"slide-title-4","text":"内容轮只回答：这一页要让人相信什么","textPreview":"内容轮只回答：这一页要让人相信什么","textChars":17,"textLines":1,"bbox":[42,72,1196,66]}
+{"kind":"shape","id":"sh/cfml0b21","slide":4,"name":"source-field","bbox":[42,178,350,388]}
+{"kind":"shape","id":"sh/zid4b61c","slide":4,"name":"claim-field","bbox":[452,178,350,388]}
+{"kind":"shape","id":"sh/eh4321kr","slide":4,"name":"boundary-field","bbox":[862,178,376,388]}
+{"kind":"textbox","id":"sh/1kfmdgji","slide":4,"name":"content-pass-title-1","text":"来源","textPreview":"来源","textChars":2,"textLines":1,"bbox":[72,220,280,50]}
+{"kind":"textbox","id":"sh/0jml4b2x","slide":4,"name":"content-pass-body-1","text":"原文、数据、决定\n先确认身份与状态","textPreview":"原文、数据、决定 | 先确认身份与状态","textChars":17,"textLines":2,"bbox":[72,302,290,132]}
+{"kind":"textbox","id":"sh/n6x4fq1o","slide":4,"name":"content-pass-title-2","text":"主张","textPreview":"主张","textChars":2,"textLines":1,"bbox":[482,220,280,50]}
+{"kind":"textbox","id":"sh/mlo36lk3","slide":4,"name":"content-pass-body-2","text":"事实与判断分开\n只写来源支持的强度","textPreview":"事实与判断分开 | 只写来源支持的强度","textChars":17,"textLines":2,"bbox":[482,302,290,132]}
+{"kind":"textbox","id":"sh/o7i1wnyx","slide":4,"name":"content-pass-title-3","text":"边界","textPreview":"边界","textChars":2,"textLines":1,"bbox":[892,220,280,50]}
+{"kind":"textbox","id":"sh/psr25sf2","slide":4,"name":"content-pass-body-3","text":"待确认、不能外推\n谁来采用与批准","textPreview":"待确认、不能外推 | 谁来采用与批准","textChars":16,"textLines":2,"bbox":[892,302,316,132]}
+{"kind":"textbox","id":"sh/25gjuxgr","slide":4,"name":"content-pass-reminder","text":"缺来源的数字、因果、负责人或日期：删除、降级，或标记待确认。","textPreview":"缺来源的数字、因果、负责人或日期：删除、降级，或标记待确认。","textChars":30,"textLines":1,"bbox":[42,590,1080,40]}
+{"kind":"textbox","id":"sh/369k3ixc","slide":4,"name":"footer-label-4","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/cvi107yt","slide":4,"name":"footer-number-4","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"notes","id":"nt/uz1ouv","slide":4,"text":"举例：会议里说“可以由小李做”不等于已经指派给小李。\n请学员说出最近一次材料中最难确认的字段。\n\n[Sources]\n- input/02-source-article.md"}
+{"kind":"slide","id":"sl/dj23xw","slide":5,"title":"第二轮","textShapes":12}
+{"kind":"textbox","id":"sh/6d0rix43","slide":5,"name":"eyebrow-5","text":"第二轮","textPreview":"第二轮","textChars":3,"textLines":1,"bbox":[42,36,300,26]}
+{"kind":"textbox","id":"sh/tgratcnu","slide":5,"name":"slide-title-5","text":"版式轮的第一条规则：一页只做一件事","textPreview":"版式轮的第一条规则：一页只做一件事","textChars":17,"textLines":1,"bbox":[42,72,1196,66]}
+{"kind":"textbox","id":"sh/8fi9k7m9","slide":5,"name":"crowded-label","text":"拥挤页：把文章机械分段","textPreview":"拥挤页：把文章机械分段","textChars":11,"textLines":1,"bbox":[42,150,530,36]}
+{"kind":"shape","id":"sh/jqp8n25s","slide":5,"name":"crowded-page","bbox":[42,202,540,390]}
+{"kind":"textbox","id":"sh/ypgrex47","slide":5,"name":"crowded-title","text":"AI 办公材料的背景、方法、数据、建议与行动","textPreview":"AI 办公材料的背景、方法、数据、建议与行动","textChars":22,"textLines":1,"bbox":[70,226,478,56]}
+{"kind":"textbox","id":"sh/lcrqpsny","slide":5,"name":"crowded-copy","text":"背景：为什么要做\n问题：材料很多但来源混乱\n数据：五个数字、三张表、四种口径\n方法：输入、内容、结构、视觉\n建议：统一模板、建立流程、加强培训\n行动：负责人、日期、预算、审批\n限制：样本、版权、权限、外发","textPreview":"背景：为什么要做 | 问题：材料很多但来源混乱 | 数据：五个数字、三张表、四种口径 | 方法：输入、内容、结构、视觉 | 建议：统一模板、建立流程、加强培训 | 行动：负责人、日期、预算、审批 | 限制：样本、版权、权限、外发","textChars":102,"textLines":7,"bbox":[70,302,478,250]}
+{"kind":"textbox","id":"sh/kri9gnmd","slide":5,"name":"focused-label","text":"聚焦页：标题给判断，证据只保留三条","textPreview":"聚焦页：标题给判断，证据只保留三条","textChars":17,"textLines":1,"bbox":[638,150,600,36]}
+{"kind":"shape","id":"sh/bmp8ji5g","slide":5,"name":"focused-page","bbox":[638,202,600,390]}
+{"kind":"textbox","id":"sh/algrad4v","slide":5,"name":"focused-title","text":"先做能审的 PPT，\n再做漂亮的 PPT","textPreview":"先做能审的 PPT， | 再做漂亮的 PPT","textChars":20,"textLines":2,"bbox":[674,236,520,112]}
+{"kind":"shape","id":"sh/cze10na5","slide":5,"name":"focused-support-dot-1","bbox":[678,398,10,10]}
+{"kind":"textbox","id":"sh/x0nitsbq","slide":5,"name":"focused-support-item-1","text":"关键事实能回到来源","textPreview":"关键事实能回到来源","textChars":9,"textLines":1,"bbox":[702,388,476,52]}
+{"kind":"shape","id":"sh/axwzyxsf","slide":5,"name":"focused-support-dot-2","bbox":[678,456,10,10]}
+{"kind":"textbox","id":"sh/by50ritk","slide":5,"name":"focused-support-item-2","text":"待确认项不被补猜","textPreview":"待确认项不被补猜","textChars":8,"textLines":1,"bbox":[702,446,476,52]}
+{"kind":"shape","id":"sh/ovehwna9","slide":5,"name":"focused-support-dot-3","bbox":[678,514,10,10]}
+{"kind":"textbox","id":"sh/pwnipsbu","slide":5,"name":"focused-support-item-3","text":"逐页渲染后再交付","textPreview":"逐页渲染后再交付","textChars":8,"textLines":1,"bbox":[702,504,476,52]}
+{"kind":"textbox","id":"sh/29czuds3","slide":5,"name":"footer-label-5","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/3al0nito","slide":5,"name":"footer-number-5","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"notes","id":"nt/dj23xw","slide":5,"text":"让学员比较两侧，先说自己会看哪里。\n删文字优先于缩字号；细节移到备注或附录。\n\n[Sources]\n- input/02-source-article.md\n- input/04-delivery-rules.md"}
+{"kind":"slide","id":"sl/7guu9e","slide":6,"title":"第三轮","textShapes":5}
+{"kind":"textbox","id":"sh/srypkzuh","slide":6,"name":"eyebrow-6","text":"第三轮","textPreview":"第三轮","textChars":3,"textLines":1,"bbox":[42,36,300,26]}
+{"kind":"textbox","id":"sh/rqporudc","slide":6,"name":"slide-title-6","text":"第三轮用检查表，不用“我觉得挺好”","textPreview":"第三轮用检查表，不用“我觉得挺好”","textChars":17,"textLines":1,"bbox":[42,72,1196,66]}
+{"kind":"textbox","id":"sh/6pgnipcr","slide":6,"name":"check-intro","text":"每项都要有观察对象、失败信号和通过标准。","textPreview":"每项都要有观察对象、失败信号和通过标准。","textChars":20,"textLines":1,"bbox":[42,132,900,40]}
+{"kind":"textbox","id":"sh/gfipozut","slide":6,"name":"footer-label-6","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/fu9ovud8","slide":6,"name":"footer-number-6","text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"table","id":"tb/szetwjat","slide":6,"name":"","rows":6,"cols":4,"preview":"检查 | 看什么 | 失败信号 | 通过标准","bbox":[42,200,1196,400]}
+{"kind":"notes","id":"nt/7guu9e","slide":6,"text":"逐行讲前两项，后三项让学员自己判断。\n提醒：视觉通过不替代版权、业务或外发批准。\n\n[Sources]\n- input/02-source-article.md\n- input/04-delivery-rules.md"}
+{"kind":"slide","id":"sl/z8fhy9","slide":7,"title":"应用","textShapes":13}
+{"kind":"textbox","id":"sh/oze1wrmd","slide":7,"name":"eyebrow-7","text":"应用","textPreview":"应用","textChars":2,"textLines":1,"bbox":[42,36,300,26]}
+{"kind":"textbox","id":"sh/3y5036l8","slide":7,"name":"slide-title-7","text":"练习：把拥挤页改成能审的一页","textPreview":"练习：把拥挤页改成能审的一页","textChars":14,"textLines":1,"bbox":[42,72,1196,66]}
+{"kind":"shape","id":"sh/2xwju14n","slide":7,"name":"exercise-line","bbox":[112,566,1040,0]}
+{"kind":"shape","id":"sh/1wni1w32","slide":7,"name":"exercise-panel-1","bbox":[42,180,376,342]}
+{"kind":"textbox","id":"sh/gbe1srmh","slide":7,"name":"exercise-step-1","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,214,80,48]}
+{"kind":"textbox","id":"sh/fa50zmlw","slide":7,"name":"exercise-title-1","text":"写唯一任务","textPreview":"写唯一任务","textChars":5,"textLines":1,"bbox":[72,292,310,54]}
+{"kind":"textbox","id":"sh/e9cjqh4b","slide":7,"name":"exercise-body-1","text":"这页要让读者理解、相信或决定什么？","textPreview":"这页要让读者理解、相信或决定什么？","textChars":17,"textLines":1,"bbox":[72,374,310,108]}
+{"kind":"shape","id":"sh/ls72dg36","slide":7,"name":"exercise-node-1","bbox":[44,552,28,28]}
+{"kind":"shape","id":"sh/0ry14vml","slide":7,"name":"exercise-panel-2","bbox":[452,180,376,342]}
+{"kind":"textbox","id":"sh/axsn65wr","slide":7,"name":"exercise-step-2","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[482,214,80,48]}
+{"kind":"textbox","id":"sh/bylofaxc","slide":7,"name":"exercise-title-2","text":"保留三条","textPreview":"保留三条","textChars":4,"textLines":1,"bbox":[482,292,310,54]}
+{"kind":"textbox","id":"sh/czup8fex","slide":7,"name":"exercise-body-2","text":"只留支持主张的证据，细节移到备注。","textPreview":"只留支持主张的证据，细节移到备注。","textChars":17,"textLines":1,"bbox":[482,374,310,108]}
+{"kind":"shape","id":"sh/x036h0v2","slide":7,"name":"exercise-node-2","bbox":[454,552,28,28]}
+{"kind":"shape","id":"sh/29sn2lwf","slide":7,"name":"exercise-panel-3","bbox":[862,180,376,342]}
+{"kind":"textbox","id":"sh/na1obqx0","slide":7,"name":"exercise-step-3","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[892,214,80,48]}
+{"kind":"textbox","id":"sh/ova54vel","slide":7,"name":"exercise-title-3","text":"标出待确认","textPreview":"标出待确认","textChars":5,"textLines":1,"bbox":[892,292,310,54]}
+{"kind":"textbox","id":"sh/pwj6d0f6","slide":7,"name":"exercise-body-3","text":"无来源图表、负责人、日期和批准状态。","textPreview":"无来源图表、负责人、日期和批准状态。","textChars":18,"textLines":1,"bbox":[892,374,310,108]}
+{"kind":"shape","id":"sh/m5w7epwz","slide":7,"name":"exercise-node-3","bbox":[864,552,28,28]}
+{"kind":"textbox","id":"sh/765onudk","slide":7,"name":"footer-label-7","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/3axkfmdw","slide":7,"name":"footer-number-7","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"notes","id":"nt/z8fhy9","slide":7,"text":"给学员 3 分钟。先改内容，不做美化。\n复盘问题：你删掉了什么？哪些仍需要人确认？\n\n[Sources]\n- input/03-course-outline.md"}
+{"kind":"slide","id":"sl/fdib65","slide":8,"title":"交付规则","textShapes":5}
+{"kind":"textbox","id":"sh/epk7u1ob","slide":8,"name":"close-eyebrow","text":"交付规则","textPreview":"交付规则","textChars":4,"textLines":1,"bbox":[42,44,220,30]}
+{"kind":"textbox","id":"sh/1cb6pw72","slide":8,"name":"close-title","text":"先做能审的 PPT，\n再做漂亮的 PPT","textPreview":"先做能审的 PPT， | 再做漂亮的 PPT","textChars":20,"textLines":2,"bbox":[42,178,980,210]}
+{"kind":"textbox","id":"sh/0b2pwb6h","slide":8,"name":"close-actions","text":"内容：来源与边界\n版式：一页一件事\n视觉：逐页渲染再交付","textPreview":"内容：来源与边界 | 版式：一页一件事 | 视觉：逐页渲染再交付","textChars":28,"textLines":3,"bbox":[42,486,620,132]}
+{"kind":"textbox","id":"sh/netor6ps","slide":8,"name":"footer-label-8","text":"P07 · 教学合成","textPreview":"P07 · 教学合成","textChars":10,"textLines":1,"bbox":[42,660,280,22]}
+{"kind":"textbox","id":"sh/2dk7y1on","slide":8,"name":"footer-number-8","text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[1184,660,54,22]}
+{"kind":"notes","id":"nt/fdib65","slide":8,"text":"请学员用一句话复述三轮方法。\n收尾：真正的完成，是下一位审阅者知道如何复核和由谁决定。\n\n[Sources]\n- input/02-source-article.md\n- input/03-course-outline.md"}

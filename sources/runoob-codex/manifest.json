@@ -1,0 +1,208 @@
+{
+  "source": {
+    "title": "ChatGPT (Codex) 教程",
+    "url": "https://www.runoob.com/codex/codex-tutorial.html",
+    "site": "菜鸟教程",
+    "copyright_notice_url": "https://www.runoob.com/disclaimer",
+    "accessed_at": "2026-07-25"
+  },
+  "status": "metadata-only-pending-republication-permission",
+  "page_count": 39,
+  "pages": [
+    {
+      "order": 1,
+      "title": "ChatGPT (Codex) 教程",
+      "url": "https://www.runoob.com/codex/codex-tutorial.html"
+    },
+    {
+      "order": 2,
+      "title": "CodeX 简介",
+      "url": "https://www.runoob.com/codex/codex-intro.html"
+    },
+    {
+      "order": 3,
+      "title": "Codex 核心概念",
+      "url": "https://www.runoob.com/codex/codex-concepts.html"
+    },
+    {
+      "order": 4,
+      "title": "Codex 安装与使用",
+      "url": "https://www.runoob.com/codex/codex-install.html"
+    },
+    {
+      "order": 5,
+      "title": "Codex 桌面应用",
+      "url": "https://www.runoob.com/codex/codex-app.html"
+    },
+    {
+      "order": 6,
+      "title": "Codex 基础入门",
+      "url": "https://www.runoob.com/codex/codex-usage.html"
+    },
+    {
+      "order": 7,
+      "title": "Codex DeepSeek",
+      "url": "https://www.runoob.com/codex/codex-deepseek-setup.html"
+    },
+    {
+      "order": 8,
+      "title": "Codex App 界面说明",
+      "url": "https://www.runoob.com/codex/codex-app-interface.html"
+    },
+    {
+      "order": 9,
+      "title": "Codex 配置与定制",
+      "url": "https://www.runoob.com/codex/codex-config-file.html"
+    },
+    {
+      "order": 10,
+      "title": "Codex 高级配置",
+      "url": "https://www.runoob.com/codex/codex-config-advanced.html"
+    },
+    {
+      "order": 11,
+      "title": "Codex 权限设置",
+      "url": "https://www.runoob.com/codex/codex-permission-settings.html"
+    },
+    {
+      "order": 12,
+      "title": "Codex 斜杆 / 命令",
+      "url": "https://www.runoob.com/codex/slash-commands.html"
+    },
+    {
+      "order": 13,
+      "title": "Codex 电脑操控",
+      "url": "https://www.runoob.com/codex/codex-computer-use.html"
+    },
+    {
+      "order": 14,
+      "title": "Codex 进阶使用技巧",
+      "url": "https://www.runoob.com/codex/codex-advanced.html"
+    },
+    {
+      "order": 15,
+      "title": "Codex 速查表",
+      "url": "https://www.runoob.com/codex/codex-commands.html"
+    },
+    {
+      "order": 16,
+      "title": "Codex IDE 扩展",
+      "url": "https://www.runoob.com/codex/codex-ide.html"
+    },
+    {
+      "order": 17,
+      "title": "Codex 命令行工具",
+      "url": "https://www.runoob.com/codex/codex-cli.html"
+    },
+    {
+      "order": 18,
+      "title": "Codex 云端版本",
+      "url": "https://www.runoob.com/codex/codex-web.html"
+    },
+    {
+      "order": 19,
+      "title": "Codex 集成与连接",
+      "url": "https://www.runoob.com/codex/codex-integrations.html"
+    },
+    {
+      "order": 20,
+      "title": "Codex 自动化与 CI/CD",
+      "url": "https://www.runoob.com/codex/codex-automation.html"
+    },
+    {
+      "order": 21,
+      "title": "Codex 工作流模式",
+      "url": "https://www.runoob.com/codex/codex-workflows.html"
+    },
+    {
+      "order": 22,
+      "title": "Codex 提示词最佳实践",
+      "url": "https://www.runoob.com/codex/codex-prompting.html"
+    },
+    {
+      "order": 23,
+      "title": "Codex 安全与企业管理",
+      "url": "https://www.runoob.com/codex/codex-security.html"
+    },
+    {
+      "order": 24,
+      "title": "Codex 模型选择",
+      "url": "https://www.runoob.com/codex/codex-models.html"
+    },
+    {
+      "order": 25,
+      "title": "Codex Agent Skills",
+      "url": "https://www.runoob.com/codex/codex-agent-skills.html"
+    },
+    {
+      "order": 26,
+      "title": "Codex 子代理",
+      "url": "https://www.runoob.com/codex/codex-subagents.html"
+    },
+    {
+      "order": 27,
+      "title": "Codex MCP",
+      "url": "https://www.runoob.com/codex/codex-mcp.html"
+    },
+    {
+      "order": 28,
+      "title": "Codex 规则与钩子",
+      "url": "https://www.runoob.com/codex/codex-hooks.html"
+    },
+    {
+      "order": 29,
+      "title": "Codex 非交互模式",
+      "url": "https://www.runoob.com/codex/codex-noninteractive.html"
+    },
+    {
+      "order": 30,
+      "title": "Codex AGENTS.md",
+      "url": "https://www.runoob.com/codex/codex-agents-md.html"
+    },
+    {
+      "order": 31,
+      "title": "Codex GitHub 集成",
+      "url": "https://www.runoob.com/codex/codex-github.html"
+    },
+    {
+      "order": 32,
+      "title": "Codex Windows",
+      "url": "https://www.runoob.com/codex/codex-windows.html"
+    },
+    {
+      "order": 33,
+      "title": "Codex Worktrees 使用",
+      "url": "https://www.runoob.com/codex/codex-worktrees.html"
+    },
+    {
+      "order": 34,
+      "title": "Codex CLI 配置",
+      "url": "https://www.runoob.com/codex/codex-config.html"
+    },
+    {
+      "order": 35,
+      "title": "Codex CLI Skills",
+      "url": "https://www.runoob.com/codex/codex-cli-skills.html"
+    },
+    {
+      "order": 36,
+      "title": "Codex CLI 沙箱与安全",
+      "url": "https://www.runoob.com/codex/codex-sandbox.html"
+    },
+    {
+      "order": 37,
+      "title": "Codex CLI 实用示例",
+      "url": "https://www.runoob.com/codex/codex-examples.html"
+    },
+    {
+      "order": 38,
+      "title": "Codex CLI 提示词技巧",
+      "url": "https://www.runoob.com/codex/codex-cli-prompting.html"
+    },
+    {
+      "order": 39,
+      "title": "Codex CLI 模型选择",
+      "url": "https://www.runoob.com/codex/codex-cli-models.html"
+    }
+  ]
+}

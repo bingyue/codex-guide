@@ -1,0 +1,4 @@
+0cb2635bab7aa622c07298afa55315a6c4f94c1fb831e98d67aa0155f3923ba0  input/01-task-brief.md
+eeeb37ad49d371450327efb46b77bb35a61054bada9baf5075d35776b3c65260  input/02-source-article.md
+9615eed9abdd9f13280e38c7ab5baa5d681600da1fa94b24372109fb592562c8  input/03-course-outline.md
+1cb58d6e6f18579e8f8e4ca62cee6b6c3424f4392b8cb0560ef00e9b0ee052fb  input/04-delivery-rules.md

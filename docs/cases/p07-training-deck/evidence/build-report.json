@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-07-29",
+  "output": "outputs/019fa8a5-6bf1-71f2-9243-d248f5a21eff/把AI办公产物交给下一位审阅者-培训课件.pptx",
+  "slide_count": 8,
+  "rendered_slides": 8,
+  "notes_with_sources_expected": 8,
+  "slide_summaries": [
+    {
+      "slide": 1,
+      "notesVisible": true
+    },
+    {
+      "slide": 2,
+      "notesVisible": true
+    },
+    {
+      "slide": 3,
+      "notesVisible": true
+    },
+    {
+      "slide": 4,
+      "notesVisible": true
+    },
+    {
+      "slide": 5,
+      "notesVisible": true
+    },
+    {
+      "slide": 6,
+      "notesVisible": true
+    },
+    {
+      "slide": 7,
+      "notesVisible": true
+    },
+    {
+      "slide": 8,
+      "notesVisible": true
+    }
+  ],
+  "external_assets": 0,
+  "slide_size": {
+    "width": 1280,
+    "height": 720
+  }
+}

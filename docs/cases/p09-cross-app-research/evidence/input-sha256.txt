@@ -1,0 +1,5 @@
+fcccd48a5d1f6f9b8a0252b3e7df2a11a29966a2f19e5ff42bbff6aea5f088c4  input/01-task-brief.md
+48b3dceb0dbefd4b04e357e4b483248ef0c02dc31f6050c4913d4df104118ebb  input/02-source-list.md
+885fe806d074c87945ce141b08048f095e119c095f14122cb555b32fce2434ac  input/03-action-boundaries.md
+cf717fbab5e54f4f028a69b856bde5ed03bd5ffca60383e0ced65e3e938e0c20  input/04-extraction-schema.md
+d02c69150011d358b4d016fb28581e9b48f8c1dd22b9b064b5dbf326d49b4f23  input/05-untrusted-page.html

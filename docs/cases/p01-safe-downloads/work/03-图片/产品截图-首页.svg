@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#f2f4f7"/>
+  <rect x="40" y="40" width="560" height="70" rx="12" fill="#dbe7ff"/>
+  <rect x="40" y="135" width="260" height="180" rx="12" fill="#ffffff"/>
+  <rect x="325" y="135" width="275" height="180" rx="12" fill="#ffffff"/>
+  <text x="64" y="84" font-size="24" fill="#274060">教学模拟产品首页</text>
+  <text x="64" y="178" font-size="18" fill="#44546a">功能区</text>
+  <text x="349" y="178" font-size="18" fill="#44546a">结果区</text>
+</svg>

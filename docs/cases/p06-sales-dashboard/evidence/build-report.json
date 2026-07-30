@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-07-29",
+  "output": "outputs/019fa8a5-6bf1-71f2-9243-d248f5a21eff/星河零售-2026Q1销售经营看板.xlsx",
+  "sheets": [
+    "Dashboard",
+    "Raw_Data",
+    "Rules",
+    "Clean_Data",
+    "Review_Queue",
+    "Monthly_Summary",
+    "Region_Summary",
+    "Checks"
+  ],
+  "raw_rows": 30,
+  "included_rows": 26,
+  "review_rows": 3,
+  "excluded_duplicate_rows": 1,
+  "expected_q1_net_sales": 146480,
+  "expected_q1_target": 144000,
+  "expected_return_impact": -1600,
+  "expected_monthly_net_sales": {
+    "2026-01": 40820,
+    "2026-02": 46350,
+    "2026-03": 59310
+  }
+}

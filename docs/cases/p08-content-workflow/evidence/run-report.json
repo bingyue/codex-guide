@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-07-29",
+  "checks_passed": 16,
+  "checks_total": 16,
+  "input_hashes": {
+    "01-content-brief.md": "a10a796a926a97aaf04030fdd705623e2e3d370378531f8be97259de7b6e2123",
+    "02-audience-questions.md": "003a2ee35588121777e156469ff5c7c5d425a85d10befd27778bbbb19e72170b",
+    "03-source-register.md": "9e15bfe35f4a3fdfbb922a944bc6fab85371db7b214cd8c956879e62dda42203",
+    "04-fact-boundaries.md": "c6073ca45daf676f8d2a9e6c5521ab8f33e1d8254b96cd2f3468f9efe8542789",
+    "05-style-rules.md": "2dc2c3b476c554451e8dd839ccead612fd0c6ff145921df28b4691d69fef41ba",
+    "06-content-history.csv": "8503beebc5a15e061040955680f1337e2e4a37c62b0606b95e65123b702927ed"
+  },
+  "draft_han_counts": {
+    "wechat": 1278,
+    "xiaohongshu": 308,
+    "video": 335
+  },
+  "results": [
+    {
+      "name": "input_files",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "output_files",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "topic_rows",
+      "passed": true,
+      "detail": "rows=5"
+    },
+    {
+      "name": "one_adopted_topic",
+      "passed": true,
+      "detail": "adopted=1"
+    },
+    {
+      "name": "wechat_length",
+      "passed": true,
+      "detail": "{'wechat': 1278, 'xiaohongshu': 308, 'video': 335}"
+    },
+    {
+      "name": "xiaohongshu_length",
+      "passed": true,
+      "detail": "{'wechat': 1278, 'xiaohongshu': 308, 'video': 335}"
+    },
+    {
+      "name": "video_length",
+      "passed": true,
+      "detail": "{'wechat': 1278, 'xiaohongshu': 308, 'video': 335}"
+    },
+    {
+      "name": "banned_terms",
+      "passed": true,
+      "detail": "{}"
+    },
+    {
+      "name": "source_ids",
+      "passed": true,
+      "detail": "{}"
+    },
+    {
+      "name": "cross_platform_invariants",
+      "passed": true,
+      "detail": "{}"
+    },
+    {
+      "name": "calendar_rows",
+      "passed": true,
+      "detail": "rows=7"
+    },
+    {
+      "name": "calendar_draft_only",
+      "passed": true,
+      "detail": "all status=草稿"
+    },
+    {
+      "name": "calendar_owner_unassigned",
+      "passed": true,
+      "detail": "all owner=待确认"
+    },
+    {
+      "name": "claim_matrix",
+      "passed": true,
+      "detail": "C01-C06"
+    },
+    {
+      "name": "source_cards",
+      "passed": true,
+      "detail": "S01-S06"
+    },
+    {
+      "name": "publish_gate_open",
+      "passed": true,
+      "detail": "one explicit approval gate"
+    }
+  ],
+  "network_actions": 0,
+  "platform_actions": 0
+}

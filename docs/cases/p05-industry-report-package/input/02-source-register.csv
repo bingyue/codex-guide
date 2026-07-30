@@ -1,0 +1,8 @@
+source_id,file,type,owner,status,use
+S01,01-task-brief.md,任务书,项目办公室,已确认,问题与边界
+S02,02-source-register.csv,来源登记表,项目办公室,已确认,来源追踪
+S03,03-pilot-data.csv,试点汇总数据,培训组,已确认,规模与反馈
+S04,04-interview-notes.md,访谈笔记,研究组,已确认,需求主题
+S05,05-meeting-notes.md,会议纪要,项目办公室,已确认,决定与行动
+S06,06-training-article.md,培训文章,课程组,已确认,讲义与方法
+S07,07-delivery-rules.md,交付规则,项目办公室,已确认,格式与验收

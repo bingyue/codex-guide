@@ -1,0 +1,6 @@
+5ba81d0a1a1b855a03f48a23c8dd410b3957b017f53abed734d038393e34001d  input/01-task-brief.md
+f29a3cd649207192b1a2d949da8b1e118d35cfdc729ac055e625c59eabf5b36c  input/02-raw-sales.csv
+206f117ec0b562615870ad8887eabe8f8e78cbe8d452868eb8aafb79fd36bd26  input/03-cleaning-rules.csv
+eb9ada9c89447b8dbccd4489a6d904fb11392f4c2f1497ea1f6f4710ae4e88d7  input/04-row-decisions.csv
+6c3a2a289225a4898e764dea03612264aa57ec3f99d44e2e72c4fce0043ac2d6  input/05-data-dictionary.csv
+d6c7e85312768806b407d310dfbb332cd1a5c337cc2090ea868831d6029ad4ab  input/06-monthly-targets.csv

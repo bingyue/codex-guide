@@ -1,0 +1,13 @@
+# Beta permission-profile example verified against official docs on 2026-07-29.
+# Do not combine this system with legacy sandbox_mode settings.
+default_permissions = "project-edit"
+
+[permissions.project-edit]
+description = "Write only in workspace roots; keep environment files denied."
+extends = ":workspace"
+
+[permissions.project-edit.filesystem.":workspace_roots"]
+"**/*.env" = "deny"
+
+[permissions.project-edit.network]
+enabled = false

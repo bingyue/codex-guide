@@ -1,0 +1,30 @@
+{
+  "name": "codex-guide",
+  "version": "0.2.0",
+  "private": true,
+  "description": "《Codex 百宝书》：从零基础到 AI 数字员工的案例驱动中文教程",
+  "type": "module",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "dev": "vuepress dev docs --host 0.0.0.0",
+    "build": "vuepress build docs",
+    "clean": "rm -rf docs/.vuepress/.cache docs/.vuepress/.temp docs/.vuepress/dist",
+    "preview": "vuepress dev docs --host 0.0.0.0",
+    "sync:book": "node scripts/sync-book-content.mjs"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.28",
+    "@vuepress/plugin-feed": "2.0.0-rc.128",
+    "@vuepress/plugin-slimsearch": "2.0.0-rc.128",
+    "sass-embedded": "^1.97.2",
+    "vue": "^3.5.26",
+    "vuepress": "2.0.0-rc.28",
+    "vuepress-theme-hope": "2.0.0-rc.106"
+  },
+  "packageManager": "pnpm@10.33.0"
+}

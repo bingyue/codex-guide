@@ -1,0 +1,14 @@
+field,type,unit_or_format,blank_rule,meaning
+source_row,integer,1—30,禁止为空,原始文件中的稳定行号
+order_id,text,业务标识,禁止为空,订单身份；不能转数字或科学计数法
+order_date_raw,text,原始日期字符串,禁止为空,先保留原样再按规则转换
+order_date,date,yyyy-mm-dd,歧义时为空并复核,清洗后的业务日期
+region_raw,text,原始地区,禁止为空,保留来源写法
+region,text,华东/华南/华北/西部,未知别名复核,清洗后的地区
+channel,text,企业直销/线上/渠道,未知值复核,订单来源渠道
+product,text,基础版/标准版/专业版,未知值复核,产品分类
+quantity,integer,件,缺失时复核,退货可为负数
+unit_price,decimal,人民币元,缺失时复核,不从其他订单补猜
+discount,decimal,0—1,缺失时复核,折扣率而非折后价
+net_sales,formula,人民币元,不可硬编码,quantity × unit_price × (1-discount)
+status,text,已确认/已退货/待定,待定进入复核,业务确认状态

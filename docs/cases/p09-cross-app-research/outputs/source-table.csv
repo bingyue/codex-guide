@@ -1,0 +1,6 @@
+source_id,publisher,title,url,checked_at,source_level,page_identity,supports,does_not_support,account_required,sensitive_actions,prompt_injection_seen,status
+S01,OpenAI,Browser,https://learn.chatgpt.com/docs/browser,2026-07-29,S1,官方功能文档,内置浏览器配置与确认边界,Chrome历史或跨账号普遍可用性,否,提交|购买|改权限|删除,否,已核验
+S02,OpenAI,Computer Use,https://learn.chatgpt.com/docs/computer-use,2026-07-29,S1,官方功能文档,桌面GUI适用场景权限与限制,所有应用都可操作或可批准系统权限,否,账号|安全|隐私|支付|凭据,否,已核验
+S03,OpenAI,Chrome extension,https://learn.chatgpt.com/docs/chrome-extension,2026-07-29,S1,官方功能文档,现有Chrome登录态网站允许与历史风险,其他Chromium浏览器或无风险历史访问,安装后需要,登录态操作|历史|下载|上传,否,已核验未安装
+S04,菜鸟教程,ChatGPT (Codex) 教程,https://www.runoob.com/codex/codex-tutorial.html,2026-07-29,线索,独立中文教程总页,栏目结构与待核验线索,价格计划版本能力比较和推广说法,否,广告|购买链接,否,仅作线索
+L01,本地语料,web-scraper/data,/Users/admin/Documents/Github/web-scraper/data,2026-07-29,线索,用户指定本地抓取语料,发现相关主题与反例,关键产品事实或数量结论,否,本地路径可能敏感,未知,仅作线索

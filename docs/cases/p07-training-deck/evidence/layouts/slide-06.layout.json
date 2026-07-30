@@ -1,0 +1,1024 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/y8m3st",
+    "id": "y8m3st",
+    "slide": 6,
+    "layoutId": "0982f160-e528-475f-8048-dbbaf09cf8b8",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "f6633fad-fa57-4c69-8e45-28765a4e9130",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Arial"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "0982f160-e528-475f-8048-dbbaf09cf8b8",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "f6633fad-fa57-4c69-8e45-28765a4e9130",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "f6633fad-fa57-4c69-8e45-28765a4e9130",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4juh4jm9",
+      "id": "1",
+      "name": "eyebrow-6",
+      "bbox": [
+        42,
+        36,
+        300,
+        26
+      ],
+      "geometry": "rect",
+      "text": "第三轮",
+      "textPreview": "第三轮",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 16,
+        "typeface": "Arial",
+        "color": "#3D8DFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第三轮"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第三轮",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Arial",
+            "color": "#3D8DFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第三轮",
+              "fontSize": 16,
+              "typeface": "Arial",
+              "color": "#3D8DFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3i10velo",
+      "id": "2",
+      "name": "slide-title-6",
+      "bbox": [
+        42,
+        72,
+        1196,
+        66
+      ],
+      "geometry": "rect",
+      "text": "第三轮用检查表，不用“我觉得挺好”",
+      "textPreview": "第三轮用检查表，不用“我觉得挺好”",
+      "resolvedFontSize": 43,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 43,
+        "typeface": "Arial",
+        "color": "#000000",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第三轮用检查表，不用“我觉得挺好”"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第三轮用检查表，不用“我觉得挺好”",
+          "resolvedTextStyle": {
+            "fontSize": 43,
+            "typeface": "Arial",
+            "color": "#000000",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第三轮用检查表，不用“我觉得挺好”",
+              "fontSize": 43,
+              "typeface": "Arial",
+              "color": "#000000",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ihsz2943",
+      "id": "3",
+      "name": "check-intro",
+      "bbox": [
+        42,
+        132,
+        900,
+        40
+      ],
+      "geometry": "rect",
+      "text": "每项都要有观察对象、失败信号和通过标准。",
+      "textPreview": "每项都要有观察对象、失败信号和通过标准。",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 23,
+        "typeface": "Arial",
+        "color": "#555B66",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "每项都要有观察对象、失败信号和通过标准。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "每项都要有观察对象、失败信号和通过标准。",
+          "resolvedTextStyle": {
+            "fontSize": 23,
+            "typeface": "Arial",
+            "color": "#555B66",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "每项都要有观察对象、失败信号和通过标准。",
+              "fontSize": 23,
+              "typeface": "Arial",
+              "color": "#555B66",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/8jqlgnmx",
+      "id": "4",
+      "bbox": [
+        42,
+        200,
+        1196,
+        400
+      ],
+      "text": "检查 | 看什么 | 失败信号 | 通过标准\n来源 | 数字、图表、图片、引语 | 找不到原页或字段 | 备注可回到输入\n结论 | 标题与证据强度 | 把相关写成因果 | 限定词与反证保留\n层级 | 标题、正文、附录 | 一页多个主任务 | 30 秒能复述主张\n视觉 | 裁切、重叠、颜色、投影 | 结构通过但页面不可读 | 8/8 逐页通过\n人工边界 | 采用、发送、模板、版权 | 生成即视为批准 | 责任人明确确认",
+      "textPreview": "检查 | 看什么 | 失败信号 | 通过标准 | 来源 | 数字、图表、图片、引语 | 找不到原页或字段 | 备注可回到输入 | 结论 | 标题与证据强度 | 把相关写成因果 | 限定词与反证保留 | 层级 | 标题、正文、附录 | 一页多个主任务 | 30 秒能复述主张 ...",
+      "rows": 6,
+      "cols": 4,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            42,
+            200,
+            180,
+            66.67
+          ],
+          "text": "检查",
+          "textPreview": "检查",
+          "fillColor": "#000000",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "检查",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "检查"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            222,
+            200,
+            350,
+            66.67
+          ],
+          "text": "看什么",
+          "textPreview": "看什么",
+          "fillColor": "#000000",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "看什么",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "看什么"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 1,
+          "column": 3,
+          "bbox": [
+            572,
+            200,
+            330,
+            66.67
+          ],
+          "text": "失败信号",
+          "textPreview": "失败信号",
+          "fillColor": "#000000",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "失败信号",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "失败信号"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 1,
+          "column": 4,
+          "bbox": [
+            902,
+            200,
+            336,
+            66.67
+          ],
+          "text": "通过标准",
+          "textPreview": "通过标准",
+          "fillColor": "#000000",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "通过标准",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "通过标准"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            42,
+            266.67,
+            180,
+            66.67
+          ],
+          "text": "来源",
+          "textPreview": "来源",
+          "fillColor": "#EAF5FB",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "来源",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "来源"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            222,
+            266.67,
+            350,
+            66.67
+          ],
+          "text": "数字、图表、图片、引语",
+          "textPreview": "数字、图表、图片、引语",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "数字、图表、图片、引语",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "数字、图表、图片、引语"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 2,
+          "column": 3,
+          "bbox": [
+            572,
+            266.67,
+            330,
+            66.67
+          ],
+          "text": "找不到原页或字段",
+          "textPreview": "找不到原页或字段",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "找不到原页或字段",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "找不到原页或字段"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 2,
+          "column": 4,
+          "bbox": [
+            902,
+            266.67,
+            336,
+            66.67
+          ],
+          "text": "备注可回到输入",
+          "textPreview": "备注可回到输入",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "备注可回到输入",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "备注可回到输入"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 3,
+          "column": 1,
+          "bbox": [
+            42,
+            333.33,
+            180,
+            66.67
+          ],
+          "text": "结论",
+          "textPreview": "结论",
+          "fillColor": "#EAF5FB",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "结论",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "结论"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            222,
+            333.33,
+            350,
+            66.67
+          ],
+          "text": "标题与证据强度",
+          "textPreview": "标题与证据强度",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "标题与证据强度",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "标题与证据强度"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 3,
+          "column": 3,
+          "bbox": [
+            572,
+            333.33,
+            330,
+            66.67
+          ],
+          "text": "把相关写成因果",
+          "textPreview": "把相关写成因果",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "把相关写成因果",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "把相关写成因果"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 3,
+          "column": 4,
+          "bbox": [
+            902,
+            333.33,
+            336,
+            66.67
+          ],
+          "text": "限定词与反证保留",
+          "textPreview": "限定词与反证保留",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "限定词与反证保留",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "限定词与反证保留"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            42,
+            400,
+            180,
+            66.67
+          ],
+          "text": "层级",
+          "textPreview": "层级",
+          "fillColor": "#EAF5FB",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "层级",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "层级"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            222,
+            400,
+            350,
+            66.67
+          ],
+          "text": "标题、正文、附录",
+          "textPreview": "标题、正文、附录",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "标题、正文、附录",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "标题、正文、附录"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "row": 4,
+          "column": 3,
+          "bbox": [
+            572,
+            400,
+            330,
+            66.67
+          ],
+          "text": "一页多个主任务",
+          "textPreview": "一页多个主任务",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "一页多个主任务",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "一页多个主任务"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "row": 4,
+          "column": 4,
+          "bbox": [
+            902,
+            400,
+            336,
+            66.67
+          ],
+          "text": "30 秒能复述主张",
+          "textPreview": "30 秒能复述主张",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "30 秒能复述主张",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "30 秒能复述主张"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "row": 5,
+          "column": 1,
+          "bbox": [
+            42,
+            466.67,
+            180,
+            66.67
+          ],
+          "text": "视觉",
+          "textPreview": "视觉",
+          "fillColor": "#EAF5FB",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "视觉",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "视觉"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "row": 5,
+          "column": 2,
+          "bbox": [
+            222,
+            466.67,
+            350,
+            66.67
+          ],
+          "text": "裁切、重叠、颜色、投影",
+          "textPreview": "裁切、重叠、颜色、投影",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "裁切、重叠、颜色、投影",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "裁切、重叠、颜色、投影"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "row": 5,
+          "column": 3,
+          "bbox": [
+            572,
+            466.67,
+            330,
+            66.67
+          ],
+          "text": "结构通过但页面不可读",
+          "textPreview": "结构通过但页面不可读",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "结构通过但页面不可读",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "结构通过但页面不可读"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 20,
+          "row": 5,
+          "column": 4,
+          "bbox": [
+            902,
+            466.67,
+            336,
+            66.67
+          ],
+          "text": "8/8 逐页通过",
+          "textPreview": "8/8 逐页通过",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "8/8 逐页通过",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "8/8 逐页通过"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 21,
+          "row": 6,
+          "column": 1,
+          "bbox": [
+            42,
+            533.33,
+            180,
+            66.67
+          ],
+          "text": "人工边界",
+          "textPreview": "人工边界",
+          "fillColor": "#EAF5FB",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "人工边界",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "人工边界"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 22,
+          "row": 6,
+          "column": 2,
+          "bbox": [
+            222,
+            533.33,
+            350,
+            66.67
+          ],
+          "text": "采用、发送、模板、版权",
+          "textPreview": "采用、发送、模板、版权",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "采用、发送、模板、版权",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "采用、发送、模板、版权"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 23,
+          "row": 6,
+          "column": 3,
+          "bbox": [
+            572,
+            533.33,
+            330,
+            66.67
+          ],
+          "text": "生成即视为批准",
+          "textPreview": "生成即视为批准",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "生成即视为批准",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "生成即视为批准"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 24,
+          "row": 6,
+          "column": 4,
+          "bbox": [
+            902,
+            533.33,
+            336,
+            66.67
+          ],
+          "text": "责任人明确确认",
+          "textPreview": "责任人明确确认",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "责任人明确确认",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "责任人明确确认"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfah0jmd",
+      "id": "5",
+      "name": "footer-label-6",
+      "bbox": [
+        42,
+        660,
+        280,
+        22
+      ],
+      "geometry": "rect",
+      "text": "P07 · 教学合成",
+      "textPreview": "P07 · 教学合成",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 3,
+        "fontSize": 13,
+        "typeface": "Arial",
+        "color": "#555B66",
+        "alignment": "left",
+        "verticalAlignment": "bottom",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "P07 · 教学合成"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "P07 · 教学合成",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "typeface": "Arial",
+            "color": "#555B66",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "P07 · 教学合成",
+              "fontSize": 13,
+              "typeface": "Arial",
+              "color": "#555B66",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ve10rels",
+      "id": "6",
+      "name": "footer-number-6",
+      "bbox": [
+        1184,
+        660,
+        54,
+        22
+      ],
+      "geometry": "rect",
+      "text": "6",
+      "textPreview": "6",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 3,
+        "fontSize": 13,
+        "typeface": "Arial",
+        "color": "#555B66",
+        "alignment": "right",
+        "verticalAlignment": "bottom",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "6"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "6",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "typeface": "Arial",
+            "color": "#555B66",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "6",
+              "fontSize": 13,
+              "typeface": "Arial",
+              "color": "#555B66",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
